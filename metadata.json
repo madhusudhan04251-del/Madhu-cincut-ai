@@ -1,0 +1,6 @@
+{
+  "name": "CineCut AI",
+  "description": "AI-powered automated video and photo editor that selects matching moments, generates custom music from prompts, exports in 4K directly to your device, and shares to YouTube and social apps.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

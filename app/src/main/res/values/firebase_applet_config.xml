@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<resources>
+    <string name="firestore_database_id" translatable="false">ai-studio-android-cinecuta-5f9d9469-81d4-4c5a-a2ca-444831c4dd3b</string>
+    <string name="recaptcha_site_key" translatable="false">6Le9F0ouAAAAAEcxj0SWCpMXeTwUu0q2QJNMAKWX</string>
+</resources>

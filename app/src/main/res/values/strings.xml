@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">CineCut AI</string>
+    <string name="tagline_free_4k">Free for All • Zero Watermark • 4K UHD</string>
+    <string name="sign_in_google">Sign in with Google</string>
+    <string name="auto_craft_cta">Auto-Craft 4K Edit</string>
+    <string name="open_on_phone">Open on Phone</string>
+    <string name="share_youtube">YouTube</string>
+    <string name="share_socials">Share Socials</string>
+</resources>

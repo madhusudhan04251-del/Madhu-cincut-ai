@@ -1,0 +1,106 @@
+{
+  "entities": {
+    "EditProject": {
+      "title": "EditProject",
+      "description": "Metadata for an AI-crafted video edit project stored per user.",
+      "type": "object",
+      "properties": {
+        "userId": {
+          "type": "string",
+          "description": "Owner Firebase Auth UID."
+        },
+        "title": {
+          "type": "string",
+          "description": "Short descriptive title of the AI edit."
+        },
+        "vibeSummary": {
+          "type": "string",
+          "description": "AI-generated visual summary and photo-matching rationale."
+        },
+        "musicPrompt": {
+          "type": "string",
+          "description": "User prompt describing the desired soundtrack."
+        },
+        "musicBlueprintSummary": {
+          "type": "string",
+          "description": "Summary of the AI-composed soundtrack (key, genre, instrumentation)."
+        },
+        "targetResolution": {
+          "type": "string",
+          "enum": ["UHD_4K", "FHD_1080P"],
+          "description": "Export resolution target."
+        },
+        "aspectRatio": {
+          "type": "string",
+          "enum": ["PORTRAIT_9_16", "LANDSCAPE_16_9", "SQUARE_1_1"],
+          "description": "Video frame aspect ratio."
+        },
+        "totalDurationSec": {
+          "type": "integer",
+          "description": "Total duration of the rendered video in seconds."
+        },
+        "selectedPhotoCount": {
+          "type": "integer",
+          "description": "Number of matching photos automatically chosen by AI."
+        },
+        "bpm": {
+          "type": "integer",
+          "description": "Musical tempo in beats per minute."
+        },
+        "watermarkFree": {
+          "type": "boolean",
+          "description": "Always true; guarantees zero watermark on export."
+        },
+        "exportedFileUri": {
+          "type": "string",
+          "description": "On-device MediaStore or FileProvider URI for direct playback and social sharing."
+        },
+        "exportedDisplayName": {
+          "type": "string",
+          "description": "Filename saved in Movies/CineCutAI on the phone."
+        },
+        "status": {
+          "type": "string",
+          "enum": ["DRAFT", "COMPLETED"],
+          "description": "Project lifecycle status."
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp when the project was created (FieldValue.serverTimestamp())."
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp when the project was last updated (FieldValue.serverTimestamp())."
+        }
+      },
+      "required": [
+        "userId",
+        "title",
+        "vibeSummary",
+        "musicPrompt",
+        "musicBlueprintSummary",
+        "targetResolution",
+        "aspectRatio",
+        "totalDurationSec",
+        "selectedPhotoCount",
+        "bpm",
+        "watermarkFree",
+        "exportedFileUri",
+        "exportedDisplayName",
+        "status",
+        "createdAt",
+        "updatedAt"
+      ]
+    }
+  },
+  "firestore": {
+    "/users/{userId}/edits/{editId}": {
+      "schema": {
+        "$ref": "#/entities/EditProject"
+      },
+      "description": "Per-user collection of AI video edit projects."
+    }
+  }
+}
